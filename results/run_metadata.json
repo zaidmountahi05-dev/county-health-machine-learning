@@ -1,0 +1,20 @@
+{
+  "dataset_sha256": "344b6ada10081d1c5844039abdc265435d6105b2168ec6d0c4e0e042934f0bd7",
+  "sheet": "Ranked Measure Data",
+  "rows": 3142,
+  "features": 28,
+  "training_rows": 2513,
+  "test_rows": 629,
+  "random_state": 42,
+  "test_size": 0.2,
+  "selection": "lowest mean 5-fold training CV RMSE",
+  "cv_folds": 5,
+  "cv_shuffle": false,
+  "learning_curve": "3-fold CV on training partition only",
+  "selected_model": "Gradient Boosting",
+  "python": "3.14.3",
+  "numpy": "2.4.3",
+  "pandas": "3.0.1",
+  "scikit_learn": "1.8.0",
+  "matplotlib": "3.10.8"
+}

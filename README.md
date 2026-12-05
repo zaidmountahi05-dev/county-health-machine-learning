@@ -88,6 +88,9 @@ Physically unhealthy days is the strongest feature in the fitted Gradient Boosti
 
 Additional diagnostics: [residual analysis](results/residual_analysis.png) · [learning curve](results/learning_curve.png).
 
+The updated learning curve shows a training-validation gap, suggesting overfitting.
+Testing shallower trees or stronger regularization within training-only CV is a useful next step.
+
 ## Repository guide
 
 | Path | Contents |
